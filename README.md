@@ -1,2 +1,21 @@
-# klencod-kotlin-AppForge__1_
-Project created by KLENCOD IDE
+# AppForge IDE
+
+تطبيق أندرويد (Kotlin + Compose) بواجهة عربية يبني تطبيقات Kotlin / Java / Flutter / HTML عبر GitHub Actions. بدون ذكاء اصطناعي.
+
+## تبنيه من الموبايل
+1. ارفع هذا المجلد كمستودع على GitHub (أو استورده في Klencod IDE).
+2. الـ workflow جاهز في `.github/workflows/build.yml`، والـ APK يطلع بالـ Artifacts.
+
+## ربط GitHub (بالتوكن فقط)
+- الإعدادات > "ربط سريع": يفتح متصفح داخلي، سجّل دخول واضغط Generate token، والتطبيق ياخذ التوكن لحاله.
+- أو الصق التوكن يدوياً (صلاحيات repo و workflow).
+
+## الميزات
+- مشاريع جديدة + استيراد ZIP + قوالب جاهزة
+- إعدادات المشروع: اسم التطبيق، الحزمة، الأيقونة (حتى للمستورد)
+- صفحة بناء بمراحل وخطوات GitHub الحية وأخطاء مختصرة عند الفشل
+- المكتبة لتثبيت وحذف الـ APK
+
+## ملاحظات
+- مشاريع HTML تتحول لتطبيق WebView وتنبني عبر GitHub (المعاينة محلية).
+- ما فيه gradle wrapper؛ الـ workflow يستخدم Gradle 8.9 مباشرة.
